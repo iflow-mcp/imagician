@@ -4,6 +4,10 @@
 
 A Model Context Protocol (MCP) server for comprehensive image editing operations including resizing, format conversion, cropping, compression, and more.
 
+<a href="https://glama.ai/mcp/servers/@flowy11/imagician">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@flowy11/imagician/badge" alt="Imagician MCP server" />
+</a>
+
 ## Features
 
 - **Resize**: Change image dimensions with various fit options
