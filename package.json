@@ -1,5 +1,5 @@
 {
-  "name": "@flowy11/imagician",
+  "name": "@iflow-mcp/imagician",
   "version": "0.1.1",
   "description": "MCP server for comprehensive image editing operations - resize, convert, crop, compress and more",
   "keywords": [
